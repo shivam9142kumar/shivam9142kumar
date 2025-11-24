@@ -1,11 +1,6 @@
-<!-- PROFILE PHOTO -->
-<p align="center">
-  <img src="/mnt/data/A_digital_photograph_within_a_circular_frame_featu.png" width="170" style="border-radius:50%;" />
-</p>
-
 <!-- TYPING ANIMATION -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=28&color=00F700&center=true&vCenter=true&width=900&lines=Hey+There!+I'm+Shivam+Kumar+👋;Data+Analyst+Intern+📊;Machine+Learning+Engineer+🤖;Full+Stack+Developer+💻;Welcome+to+My+GitHub+Profile!+🔥" />
+  <img src="https://readme-typing-svg.herokuapp.com?size=28&color=00F700&center=true&vCenter=true&width=900&lines=Hey+There!+I'm+Shivam+Kumar+👋;Data+Analyst;Machine+Learning+Engineer+🤖;;Welcome+to+My+GitHub+Profile!+🔥" />
 </p>
 
 ---
@@ -13,8 +8,8 @@
 # 🚀 About Me  
 🎓 **B.Tech CSE Student at LPU**  
 💼 **Data Analyst Intern — Futurense EdTech (2025)**  
-💡 Skilled in **ML, Python, Big Data, Dashboards, Cloud**  
-🌱 Currently learning **LLMs, TensorFlow, Distributed Computing**  
+💡 Skilled in **Python, SQL, Big Data, Dashboards, Cloud**  
+🌱 Currently learning **LLMs, ML, Distributed Computing**  
 🔥 Passionate about **real-world ML projects & full-stack development**
 
 ---
@@ -84,25 +79,13 @@
 
 ---
 
-# 📊 GitHub Stats  
+# 📊 GitHub Stats 
+![Profile Views](https://komarev.com/ghpvc/?username=shivam9142kumar&label=Profile%20Views&color=blue&style=for-the-badge)
 
-<p align="center">
-  <img width="45%" src="https://github-readme-stats.vercel.app/api?username=shivam9142kumar&show_icons=true&theme=tokyonight" />
-  <img width="45%" src="https://github-readme-streak-stats.herokuapp.com/?user=shivam9142kumar&theme=tokyonight" />
-</p>
+![GitHub Followers](https://img.shields.io/github/followers/shivam9142kumar?style=for-the-badge)
+![GitHub Stars](https://img.shields.io/github/stars/shivam9142kumar?style=for-the-badge)
+![GitHub Repo Count](https://img.shields.io/badge/Public%20Repos-🗂️-brightgreen?style=for-the-badge)
 
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivam9142kumar&layout=compact&theme=tokyonight" />
-</p>
-
----
-
-# 🏆 GitHub Trophies  
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=shivam9142kumar&theme=onedark&margin-w=10" />
-</p>
-
----
 
 # 📫 Connect With Me  
 
@@ -116,11 +99,4 @@
   <a href="https://github.com/shivam9142kumar">
     <img src="https://img.shields.io/badge/GitHub-171515?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-</p>
-
----
-
-# 🌊 Footer  
-<p align="center">
-  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" />
 </p>
